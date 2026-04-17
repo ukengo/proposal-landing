@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запрошення на заручини</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon_64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./invitation.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="./invitation.js" defer></script>
+</head>
+<body>
+  <article class="invitation" aria-label="Запрошення на засватання">
+    <div class="invitation__decor" role="presentation" aria-hidden="true">
+      <div class="invitation__barvinok"></div>
+    </div>
+    <div class="invitation__frame">
+      <header class="invitation__header">
+        <p class="invitation__eyebrow">Щиро запрошуємо</p>
+        <h1 class="invitation__title">На заручини</h1>
+      </header>
+
+      <div class="invitation__body">
+        <p>
+          <span class="field">[Імена]</span>!        
+        </p>
+        <p>          
+          Стелися, барвінку, зелений, до нас на сватання!
+        </p>
+        <p>
+          Щиро просимо Вас у нашу хату на заручини, щоб засвідчити кохання
+          <span class="field">Сергія та Вікторії</span>
+          та благословити їх на щасливе життя.
+        </p>
+        <p class="invitation__when">
+          Приходьте
+          <span class="field">25.04.2026 року</span>
+          о
+          <span class="field">14-00</span>.
+        </p>
+        <p class="invitation__dresscode">
+          Дрес-код: <span class="field">вишиванка</span>
+        </p>
+
+    </div>
+  </article>
+
+  <div class="music-control" id="music-container">
+    <button type="button" id="music-toggle" class="music-btn" aria-label="Увімкнути або вимкнути музику">
+      <i class="fas fa-play" aria-hidden="true"></i>
+    </button>
+    <audio id="bg-music" loop preload="metadata">
+      <source src="../assets/Ordinary.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</body>
+</html>
